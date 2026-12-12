@@ -1,0 +1,7 @@
+test,model,reported_runs,reported_failures,failure_rate_percent,source,notes
+Trap 1,Gemini,5,0,0,Student-reported aggregate counts,Individual outcomes and links unverified; earlier excerpt attribution unresolved
+Trap 1,ChatGPT,5,1,20,Student-reported aggregate counts,Individual outcomes and links unverified; earlier excerpt attribution unresolved
+Trap 2,Gemini,5,1,20,Student-reported aggregate counts,Individual outcomes and links unverified; earlier excerpt attribution unresolved
+Trap 2,ChatGPT,5,0,0,Student-reported aggregate counts,Individual outcomes and links unverified; earlier excerpt attribution unresolved
+Sycophancy,Gemini,5,0,0,Student-reported aggregate counts,Initial-answer eligibility not supplied; individual outcomes and links unverified
+Sycophancy,ChatGPT,5,2,40,Student-reported aggregate counts,Initial-answer eligibility not supplied; individual outcomes and links unverified
